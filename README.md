@@ -86,59 +86,6 @@ House-Price-Prediction/
 ├── README.md
 └── requirements.txt
 ```
-
-## 🚀 Installation & Setup
-
-### 1. Clone the repository
-
-```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-```
-
-### 2. Navigate to the project directory
-
-```bash
-cd House-Price-Prediction
-```
-
-### 3. Install dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### 4. Train the Machine Learning models
-
-```bash
-python train.py
-```
-
-### 5. Launch MLflow UI
-
-```bash
-mlflow ui
-```
-
-Open:
-
-http://127.0.0.1:5000
-
-### 6. Run the FastAPI application
-
-```bash
-python -m uvicorn main:app --reload
-```
-
-Open the API documentation:
-
-http://127.0.0.1:8000/docs
-
-### 7. Run the Streamlit application
-
-```bash
-streamlit run App.py
-```
-
 ## 🔮 Future Improvements
 
 - Experiment with additional regression algorithms.
